@@ -652,7 +652,6 @@ export const es = {
     "close": "Cerrar",
     "cancel": "Cancelar",
     "save": "Guardar",
-    "edit": "Editar",
     "delete": "Eliminar",
     "loading": "Cargando",
     "back": "Volver",
@@ -1355,12 +1354,6 @@ export const es = {
       "title": "Abrir al iniciar sesión",
       "aria": "Iniciar EdgeEver al arrancar el sistema",
       "requiresApproval": "Permite EdgeEver en los Ajustes del Sistema para completar la activación.",
-      "saveFailed": "No se pudo guardar esta configuración."
-    },
-    "menuBar": {
-      "title": "Ocultar barra de menú automáticamente",
-      "description": "Oculta la barra de menú de la ventana de forma predeterminada. Pulsa Alt para mostrarla cuando la necesites.",
-      "aria": "Ocultar automáticamente la barra de menú de la ventana",
       "saveFailed": "No se pudo guardar esta configuración."
     },
     "spellcheckTitle": "Subrayar errores ortográficos",
@@ -3906,11 +3899,6 @@ export const es = {
     "resetPassword": "Restablecer contraseña",
     "resetTitle": "Restablecer contraseña de {{username}}",
     "resetDescription": "Las demás sesiones de esta cuenta se revocarán tras el restablecimiento.",
-    "deleteTitle": "Eliminar miembro {{username}}",
-    "deleteDescription": "Al eliminar esta cuenta se revocarán de inmediato todas sus sesiones y se borrarán de forma permanente su espacio de trabajo personal, notas, libretas, etiquetas, elementos compartidos y archivos adjuntos. Esta acción no se puede deshacer.",
-    "deleteConfirmAction": "Eliminar cuenta permanentemente",
-    "deleting": "Eliminando...",
-    "deleteFailed": "No se pudo eliminar la cuenta del miembro. Inténtalo de nuevo.",
     "enabled": "Habilitado",
     "disabled": "Deshabilitado",
     "failed": "Error en la operación de la cuenta. Comprueba los datos e inténtalo de nuevo.",

@@ -652,7 +652,6 @@ export const de = {
     "close": "Schließen",
     "cancel": "Abbrechen",
     "save": "Speichern",
-    "edit": "Bearbeiten",
     "delete": "Löschen",
     "loading": "Laden",
     "back": "Zurückgehen",
@@ -1355,12 +1354,6 @@ export const de = {
       "title": "Beim Systemstart ausführen",
       "aria": "EdgeEver beim Systemstart ausführen",
       "requiresApproval": "Erlauben Sie EdgeEver in den Systemeinstellungen, um die Aktivierung abzuschließen.",
-      "saveFailed": "Diese Einstellung konnte nicht gespeichert werden."
-    },
-    "menuBar": {
-      "title": "Menüleiste automatisch ausblenden",
-      "description": "Fenster-Menüleiste standardmäßig ausblenden. Drücken Sie Alt, um sie bei Bedarf anzuzeigen.",
-      "aria": "Fenster-Menüleiste automatisch ausblenden",
       "saveFailed": "Diese Einstellung konnte nicht gespeichert werden."
     },
     "spellcheckTitle": "Rechtschreibfehler unterstreichen",
@@ -3906,11 +3899,6 @@ export const de = {
     "resetPassword": "Passwort zurücksetzen",
     "resetTitle": "Passwort für {{username}} zurücksetzen",
     "resetDescription": "Andere Sitzungen für dieses Konto werden nach dem Zurücksetzen widerrufen.",
-    "deleteTitle": "Mitglied {{username}} löschen",
-    "deleteDescription": "Beim Löschen dieses Kontos werden alle Sitzungen sofort widerrufen und der persönliche Arbeitsbereich, Notizen, Notizbücher, Tags, Freigaben und Anhänge unwiderruflich entfernt.",
-    "deleteConfirmAction": "Konto endgültig löschen",
-    "deleting": "Wird gelöscht...",
-    "deleteFailed": "Das Mitgliedskonto konnte nicht gelöscht werden. Bitte versuchen Sie es erneut.",
     "enabled": "Aktiviert",
     "disabled": "Deaktiviert",
     "failed": "Der Kontovorgang ist fehlgeschlagen. Überprüfen Sie die Eingabe und versuchen Sie es erneut.",

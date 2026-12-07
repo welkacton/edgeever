@@ -652,7 +652,6 @@ export const fr = {
     close: "Fermer",
     cancel: "Annuler",
     save: "Enregistrer",
-    edit: "Modifier",
     delete: "Supprimer",
     loading: "Chargement",
     back: "Retour",
@@ -1355,12 +1354,6 @@ export const fr = {
       title: "Lancer au démarrage",
       aria: "Lancer EdgeEver au démarrage",
       requiresApproval: "Autorisez EdgeEver dans les Réglages Système pour activer cette option.",
-      saveFailed: "Impossible d'enregistrer ce paramètre."
-    },
-    menuBar: {
-      title: "Masquer automatiquement la barre de menus",
-      description: "Masque la barre de menus de la fenêtre par défaut. Appuyez sur Alt pour l'afficher si nécessaire.",
-      aria: "Masquer automatiquement la barre de menus de la fenêtre",
       saveFailed: "Impossible d'enregistrer ce paramètre."
     },
     spellcheckTitle: "Souligner les fautes d'orthographe",
@@ -3906,11 +3899,6 @@ export const fr = {
     resetPassword: "Réinitialiser le mot de passe",
     resetTitle: "Réinitialiser le mot de passe pour {{username}}",
     resetDescription: "Les autres sessions de ce compte seront révoquées après la réinitialisation.",
-    deleteTitle: "Supprimer le membre {{username}}",
-    deleteDescription: "La suppression de ce compte révoquera immédiatement toutes ses sessions et supprimera définitivement son espace de travail personnel, ses notes, carnets, étiquettes, partages et pièces jointes. Cette action est irréversible.",
-    deleteConfirmAction: "Supprimer le compte définitivement",
-    deleting: "Suppression...",
-    deleteFailed: "Échec de la suppression du compte membre. Veuillez réessayer.",
     enabled: "Activé",
     disabled: "Désactivé",
     failed: "L'opération sur le compte a échoué. Vérifiez votre saisie et réessayez.",
